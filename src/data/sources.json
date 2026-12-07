@@ -1,0 +1,30 @@
+[
+  {
+    "id": "bmrcl",
+    "name": "Bangalore Metro Rail Corporation Limited",
+    "url": "https://english.bmrc.co.in/metro-network/",
+    "reviewed": "2026-12-07",
+    "note": "Official metro network, station and service information. Check the operator for current operations and extensions."
+  },
+  {
+    "id": "bmtc",
+    "name": "Bangalore Metropolitan Transport Corporation",
+    "url": "https://mybmtc.karnataka.gov.in/",
+    "reviewed": "2026-12-07",
+    "note": "Official bus network and passenger information."
+  },
+  {
+    "id": "blr-airport",
+    "name": "Kempegowda International Airport Bengaluru",
+    "url": "https://www.bengaluruairport.com/",
+    "reviewed": "2026-12-07",
+    "note": "Airport location and passenger information."
+  },
+  {
+    "id": "indicative",
+    "name": "NammaNest editorial estimates",
+    "url": "",
+    "reviewed": "2026-12-07",
+    "note": "Neighbourhood character, fit, amenities, trade-offs and broad budget bands are editorial orientation—not a verified inventory, survey, current quote or valuation. Sample listing data is fictional."
+  }
+]
